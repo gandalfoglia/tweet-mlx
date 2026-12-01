@@ -1,0 +1,13 @@
+[project]
+name = "tweet-mlx"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.5.0",
+    "mlx-lm>=0.32.2",
+    "safetensors>=0.8.0",
+    "sentencepiece>=0.2.3",
+    "torch>=2.15.0",
+    "transformers>=5.24.1",
+]
